@@ -1,0 +1,5 @@
+/success     /success.html    200
+/impressum   /impressum.html  200
+/datenschutz /datenschutz.html 200
+/agb         /agb.html        200
+/*           /index.html      200
